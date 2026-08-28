@@ -1,0 +1,1 @@
+print("name:karthi/n age:19")
